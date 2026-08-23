@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Local environment / secrets
+.env
+.streamlit/secrets.toml
+
+# Household data
+data/*
+!data/.gitkeep
+
+# DuckDB database files
+*.duckdb
+*.duckdb.wal
+
+# Pytest
+.pytest_cache/
+
+# Build / package artifacts
+*.egg-info/
+build/
+dist/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
