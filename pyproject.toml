@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "household-budget"
+version = "0.1.0"
+description = "A Streamlit household budgeting application"
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb",
+    "pandas",
+    "streamlit",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["household_budget*"]
