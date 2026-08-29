@@ -12,8 +12,10 @@ class Col:
     name: str
     rename: str
     dtype: str
-    sql_type: str | None = None
-    final_name: str | None = None
+
+    # derived only
+    sql_type: str = field(init=False)
+    final_name: str = field(init=False)
 
     def __post_init__(self):
         if self.sql_type is None:
@@ -52,7 +54,11 @@ class Schema:
 
 CHASE_CC_SCHEMA = Schema(cols=[
     Col(name='Transaction Date', rename='transaction_date', dtype='date'),
-    Col(name='Description', rename='', dtype='date'),
-    Col(name='Amount', rename='amount', dtype='float')
+    Col(name='Post Date', rename='post_date', dtype='date'),
+    Col(name='Description', rename='description', dtype='str'),
+    Col(name='Category', rename='category', dtype='str'),
+    Col(name='type', rename='type', dtype='str'),
+    Col(name='Amount', rename='amount', dtype='float'),
+    Col(name='Memo', rename='memo', dtype='str'),
     ]
 )
