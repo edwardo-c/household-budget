@@ -10,8 +10,7 @@ __pycache__/
 .streamlit/secrets.toml
 
 # Household data
-data/*
-!data/.gitkeep
+data
 
 # DuckDB database files
 *.duckdb
