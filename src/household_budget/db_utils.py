@@ -1,9 +1,6 @@
 from pathlib import Path
 import duckdb
-from household_budget.config import SQL_VIEWS_DIR, SQL_TABLES_DIR
-
-
-from config import FilePaths
+from household_budget.config import FilePaths, SQL_VIEWS_DIR, SQL_TABLES_DIR
 
 def get_conn(
         db_path: Path = FilePaths.DB_PATH
